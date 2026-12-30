@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DP0maM5RP+0nLxQSQ8xAFW0uTTi1JjrSUNMQ4XR7++M='; style-src 'sha256-Fd3fu5TpbZRSkiqcT0So0uJMkXSlfO6FfvU7tHVPG5Q='; connect-src 'none'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-eV3hw98P3NPth2GkQY0T1jEBB0LQbXsVC3Kzeu2RSRw=' https://hm.baidu.com/hm.js; style-src 'sha256-zC6PCXN1lx8euJq42O6SnBn8yS8KCvpIKLoKyORJwqo='; connect-src 'none'; img-src data: https://hm.baidu.com/hm.gif; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SiteScout · 全球项目搜索</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#182c43;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}button,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;padding:4px 10px}button:hover,a{color:#0076b5}a{text-decoration:none}a:hover{text-decoration:underline}header{background:white;border-bottom:1px solid #e2e9f0}.wrap{width:min(1200px,95%);margin:auto}.flex,nav,form,.top,.tabs,.tags,.logo,.act,.menu{display:flex;align-items:center}nav{height:68px;gap:38px}nav strong{font-size:24px;letter-spacing:-1px}.logo{gap:9px}.menu{height:100%;gap:20px}.menu button{height:100%;font-size:16px;border-bottom:3px solid transparent}.menu .on{color:#007bbb;border-color:#00a8e8;font-weight:650}.right{margin-left:auto}.muted,small{color:#6a7e93}small{font-size:13px}form{margin:21px 0 14px;height:54px;background:white;border:2px solid #009cd9;border-radius:9px;overflow:hidden;gap:16px;padding-left:18px}form input{min-width:0;flex:1;font-size:16px;border:0;outline:0}form:focus-within{box-shadow:0 0 0 3px #cbeaff}form button{background:#008fce;color:white;align-self:stretch;min-width:132px;font-weight:600;font-size:17px;letter-spacing:.18em}form button:hover{background:#0077ad;color:#fff}.panel,#results{background:#fff;border:1px solid #e4eaf1;border-radius:10px;overflow:hidden}.top{padding:0 22px;justify-content:space-between;gap:12px;border-bottom:1px solid #e1eaf0;min-height:54px}.tabs{gap:20px}.tabs button{font-weight:500;padding:0 3px;height:54px;border-bottom:2px solid transparent}.tabs button.on{color:#0077b6;font-weight:650;border-color:#009bdc}#results{margin-top:16px}article{padding:18px 24px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(196px,.8fr) 155px;gap:24px;align-items:center;border-bottom:1px solid #e5ebf0;cursor:pointer}article:hover{background:#f8fcff}h1,h2,h3,p{margin:0}.title{font-size:19px;padding:0;font-weight:650;text-align:left;line-height:1.35}.tags{gap:7px;margin-top:8px;flex-wrap:wrap}.tags span{font-size:13px;padding:1px 8px;background:#f0f4f8;color:#496078;border-radius:4px}.tags .tech{background:#e8f5fe;color:#026b9f}.company{font-size:17px;font-weight:600}.where{color:#5e7186;font-size:14px;margin-top:3px}.suggest{margin-top:8px;color:#3f5367;font-size:14px}.suggest b{color:#0078ad;font-weight:600;margin-right:9px}.state{color:#a55710;font-weight:600;white-space:nowrap;font-size:15px}.state.do{color:#087660}.act{justify-content:flex-end;gap:10px}.star{font-size:23px;color:#8a9bb1;line-height:1.2}.star.on{color:#ec9819}.date{text-align:right;padding-right:10px;margin-top:6px;font-size:13px;color:#72849a}.top strong{color:#0076ac}.reset{font-size:14px;color:#486681}footer{font-size:13px;color:#718196;text-align:center;margin:22px auto 32px}.note{padding:30px;text-align:center}.hint{color:#6a7e93;font-size:13px}.link{font-weight:600;color:#0077ad}dialog{border:0;padding:0;color:inherit;border-radius:14px;width:min(630px,94%);max-height:92vh}dialog::backdrop{background:#0e253c66}dialog h2{font-size:23px}dialog h3{font-size:15px;margin:18px 0 4px;color:#0b6a92}.dcontent{padding:26px 30px}.close{font-size:22px}.dcontent .flex{justify-content:space-between}dialog .text{font-size:16px;line-height:1.65}dialog .big{margin:0 8px 0 0;padding:9px 15px;background:#0079ae;color:#fff;border-radius:6px}.ask{background:#eef8fd;border-radius:8px;padding:14px;margin:16px 0}.ask p{margin-bottom:9px}.ask button{padding:0}.toolbar{gap:10px;display:flex;align-items:center;margin-top:20px;flex-wrap:wrap}
@@ -348,6 +348,14 @@ button.nextAction:hover .what{text-decoration:underline}
 #scanInfo{margin:8px 3px 12px;font-size:13px;line-height:1.5;color:#697b8b;font-variant-numeric:tabular-nums}
 @media(max-width:620px){#scanInfo{margin:8px 1px 10px;font-size:12px}.fullStamp{display:none}}
 @media(max-width:370px){#scanInfo{font-size:11px;letter-spacing:-.2px}}
+.analyticsChoice:not([hidden]){display:flex;align-items:center;gap:16px;position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(910px,95vw);background:white;box-shadow:0 3px 20px #173b5622;border:1px solid #cadae9;border-radius:10px;padding:14px 18px;z-index:10;font-size:14px;color:#3f5669;line-height:1.6}
+.analyticsChoice a,.analyticsPrefs{color:#01689b;text-decoration:underline}
+.analyticsActions{display:flex;gap:8px;flex:none}
+.analyticsActions button{background:#eef6fb;color:#185779;border:1px solid #bad3e3;border-radius:6px;padding:6px 14px;font-weight:600}
+.analyticsActions button:hover{background:#daefff}
+.analyticsPrefs{font-size:13px}
+@media(max-width:680px){.analyticsChoice:not([hidden]){display:block;padding:10px 14px;font-size:13px}.analyticsActions{margin-top:7px;justify-content:flex-end}.analyticsActions button{padding:4px 13px}}
+
 </style>
 <header><nav class="wrap"><div class="logo"><svg viewBox="0 0 36 36" width="34" height="34" fill="none"><rect width="36" height="36" rx="10" fill="#0097d4"/><path d="M8 23l8-8 5 4 8-9M21 10h8v8" stroke="white" stroke-width="3" stroke-linejoin="round"/><path d="M8 29h20" stroke="#d0f5ff" stroke-width="2"/></svg><strong>SiteScout</strong></div><div class="menu"><button id="all" class="on">项目搜索</button><button id="mine">我的收藏</button></div>
 <div class="tips"><small class="right">公开资料</small>
@@ -1211,4 +1219,112 @@ window.addEventListener('storage',e=>{
  if(e.key==='ss.ratings.v1'){for(const k in ratings)delete ratings[k];Object.assign(ratings,savedJson(e.key,{}))}
  redraw();if($('detail').open&&activeDetail)followPanel(activeDetail)
 })
+
+// Optional Baidu Tongji. Only the public SiteScout route is eligible.
+;(()=>{
+ if(location.origin!=='https://thisisus7.github.io'||!['/sitescout/','/sitescout/index.html'].includes(location.pathname))return
+ const consentKey='sitescout.analytics.v1'
+ const id='4dc3b3efaac6547902731341b29dad03'
+ const read=()=>{try{return localStorage.getItem(consentKey)}catch{return null}}
+ const prefs=el(document.querySelector('footer'),'button','访问统计设置','analyticsPrefs')
+ prefs.type='button'
+ const prompt=el(document.querySelector('main'),'aside','','analyticsChoice')
+ prompt.setAttribute('aria-label','可选访问统计')
+ const msg=el(prompt,'div')
+ el(msg,'span','允许百度统计使用 Cookie 处理访问时间、时长、设备及功能使用情况，帮助改进 SiteScout？拒绝不影响使用。 ')
+ const policy=el(msg,'a','隐私说明')
+ policy.href='https://tongji.baidu.com/web/help/article?id=330&type=0'
+ policy.target='_blank';policy.rel='noopener noreferrer'
+ const buttons=el(prompt,'div','','analyticsActions')
+ const no=el(buttons,'button','拒绝'),yes=el(buttons,'button','允许')
+ no.type=yes.type='button'
+ let enabled=false,choice=read(),visibleSince=null,elapsed=0
+ const update=()=>{
+   prefs.textContent='访问统计设置'+(choice==='yes'?'（已允许）':choice==='no'?'（已拒绝）':'')
+   no.textContent=choice==='yes'?'撤回同意':'拒绝'
+   yes.textContent=choice==='yes'?'保留设置':'允许'
+ }
+ const queue=(...args)=>{if(enabled){try{window._hmt.push(args)}catch{}}}
+ const track=action=>queue('_trackEvent','SiteScout',action)
+ const milestones=[15,60,180,300,600]
+ const tick=()=>{
+   if(!enabled)return
+   const t=performance.now()
+   if(visibleSince!==null)elapsed+=Math.max(0,t-visibleSince)
+   visibleSince=document.visibilityState==='visible'?t:null
+   while(milestones.length&&elapsed>=milestones[0]*1000)track('前台停留'+milestones.shift()+'秒')
+ }
+ const enable=()=>{
+   if(enabled)return
+   enabled=true
+   window._hmt=window._hmt||[]
+   const js=document.createElement('script')
+   js.src='https://hm.baidu.com/hm.js?'+id
+   js.async=true
+   js.referrerPolicy='origin'
+   document.head.append(js)
+   tick()
+   setInterval(tick,5000)
+   document.addEventListener('visibilitychange',tick)
+   window.addEventListener('pagehide',()=>{tick();visibleSince=null})
+   window.addEventListener('pageshow',tick)
+ }
+ const save=value=>{
+   choice=value
+   try{localStorage.setItem(consentKey,value)}catch{}
+   prompt.hidden=true;update()
+   if(value==='yes'){enable();return}
+   if(enabled){
+    queue('_setAutoTracking',false)
+    enabled=false
+    for(const prefix of ['Hm_lvt_','Hm_lpvt_','HMACCOUNT_']){
+      for(const path of ['/sitescout/','/'])document.cookie=prefix+id+'=; Max-Age=0; Path='+path+'; Secure; SameSite=Lax'
+    }
+    location.reload()
+   }
+ }
+ prefs.onclick=()=>{prompt.hidden=!prompt.hidden;if(!prompt.hidden)no.focus({preventScroll:true})}
+ no.onclick=()=>save('no')
+ yes.onclick=()=>save('yes')
+ update();prompt.hidden=['yes','no'].includes(choice)
+ if(choice==='yes')enable()
+ window.addEventListener('storage',e=>{
+   if(e.key!==consentKey&&e.key!==null)return
+   choice=read();update()
+   if(enabled&&choice!=='yes'){queue('_setAutoTracking',false);enabled=false;location.reload()}
+   else if(choice==='yes'){prompt.hidden=true;enable()}
+   else prompt.hidden=choice==='no'
+ })
+ $('search').addEventListener('submit',()=>{if($('q').value.trim())track('提交搜索')})
+ $('filterpanel').addEventListener('change',()=>track('筛选项目'))
+ $('published').addEventListener('change',()=>track('筛选发布时间'))
+ $('followFilter').addEventListener('change',()=>track('筛选跟进时间'))
+ document.addEventListener('click',e=>{
+   if(!enabled)return
+   const a=e.target
+   if(a.closest('#items article .star')){
+     track(a.closest('.star').classList.contains('on')?'取消收藏':'收藏项目')
+   }else if(a.closest('#items article,.projectLink'))track('打开项目详情')
+   else if(a.closest('#detail .toolbar .big'))track(a.closest('.big').textContent.includes('取消')?'取消收藏':'收藏项目')
+   else if(a.closest('.aiQuestion button'))track('复制AI问题')
+   else if(a.closest('#sources'))track('查看数据来源')
+   else if(a.closest('#mine'))track('查看我的收藏')
+   else if(a.closest('#earlySet'))track('筛选项目')
+ },true)
+ const modal=$('detail')
+ let counted=false
+ const seen='IntersectionObserver' in window?new IntersectionObserver(entries=>{
+   if(enabled&&modal.open&&!counted&&entries.some(e=>e.isIntersecting&&e.intersectionRatio>=0.5&&e.target.isConnected)){
+     counted=true;track('查看AI分析')
+   }
+ },{threshold:0.5}):null
+ modal.addEventListener('close',()=>{counted=false;seen?.disconnect()})
+ new MutationObserver(()=>{
+   seen?.disconnect()
+   const a=modal.querySelector('.aiAnalysis')
+   if(a&&modal.open&&!counted)seen?.observe(a)
+ }).observe($('content'),{childList:true})
+})()
+
+
 </script></html>
